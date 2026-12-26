@@ -1,6 +1,8 @@
 <!-- Header / Typing effect -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4ade80&center=true&vCenter=true&width=600&lines=%3E+ssh+guest%40sanssin.dev;%3E+Establishing+secure+connection...;%3E+Access+Granted.;%3E+Welcome+to+Nur+Ihsanudin's+Workspace!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4ade80&center=true&vCenter=true&width=600&lines=%3E+ssh+guest%40sanssin.github.io;%3E+Establishing+secure+connection...;%3E+Access+Granted.;%3E+Welcome+to+Nur+Ihsanudin's+Workspace!" alt="Typing SVG" />
+  <br/>
+  <strong>Portfolio:</strong> <a href="https://sanssin.github.io">sanssin.github.io</a>
 </div>
 
 <br/>
@@ -24,16 +26,18 @@ sanssin@ubuntu:~$ ls -l ./skills
 ```
 
 <p align="left">
-  <strong>💻 Frontend & Scripting:</strong><br/>
+  <strong>💻 Languages & Frameworks:</strong><br/>
   <br/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="40" alt="React" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40" alt="NodeJS" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" alt="Python" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" height="40" alt="Flask" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++" />&nbsp;
+  <img src="https://cdn.simpleicons.org/flask/3BABC3" height="40" alt="Flask" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height="40" alt="TensorFlow" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="40" alt="PyTorch" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="40" alt="PHP" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" height="40" alt="Bash" />&nbsp;
+  <img src="https://cdn.simpleicons.org/gnubash/4EAA25" height="40" alt="Bash" />&nbsp;
   <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" height="40" alt="Matlab" />
 </p>
 
@@ -58,7 +62,7 @@ Loading repositories...
 | | |
 | :---: | :---: |
 | <br/><a href="https://github.com/Sanssin/Inite"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=2000&color=7aa2f7&center=true&vCenter=true&width=350&height=40&lines=%3E_Inite" alt="Inite" /></a><br/><br/>Indonesian Nuclear Interactive Website.<br/><br/>`React` `JavaScript` `Python` `HTML5`<br/><br/> | <br/><a href="https://github.com/Sanssin/pkm-simulator-PLTN"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=2000&color=f7768e&center=true&vCenter=true&width=350&height=40&lines=%3E_PWR+NPP+Simulator" alt="PWR NPP Simulator" /></a><br/><br/>Firmware for PWR nuclear reactor simulation using Raspberry Pi.<br/><br/>`Python` `Raspberry Pi` `Touchscreen`<br/><br/> |
-| <br/><a href="https://github.com/Sanssin/Smart-Irrigation-System-based-Time-using-Arduino-and-RTC"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=2000&color=9ece6a&center=true&vCenter=true&width=350&height=40&lines=%3E_Smart+Irrigation" alt="Smart Irrigation System" /></a><br/><br/>Automated plant watering system based on Arduino and RTC.<br/><br/>`Arduino` `C++` `RTC`<br/><br/> | <br/><a href="https://github.com/Sanssin/esp32-oscilloscope"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=2000&color=e0af68&center=true&vCenter=true&width=350&height=40&lines=%3E_ESP32+Oscilloscope" alt="ESP32 Oscilloscope" /></a><br/><br/>Digital oscilloscope project utilizing ESP32 microcontroller.<br/><br/>`ESP32` `C++`<br/><br/> |
+| <br/><a href="https://github.com/Sanssin/kartini-reactor-power-prediction-using-LSTM"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=2000&color=9ece6a&center=true&vCenter=true&width=350&height=40&lines=%3E_Reactor+Power+LSTM" alt="Kartini Reactor Power Prediction" /></a><br/><br/>LSTM model and simulator for predicting Kartini research reactor power.<br/><br/>`Python` `TensorFlow` `Streamlit`<br/><br/> | <br/><a href="https://github.com/Sanssin/esp32-oscilloscope"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&pause=2000&color=e0af68&center=true&vCenter=true&width=350&height=40&lines=%3E_ESP32+Oscilloscope" alt="ESP32 Oscilloscope" /></a><br/><br/>Digital oscilloscope project utilizing ESP32 microcontroller.<br/><br/>`ESP32` `C++`<br/><br/> |
 
 <br/>
 
@@ -68,7 +72,7 @@ sanssin@ubuntu:~$ htop --user sanssin --view github_stats
 ```
 
 <div align="center">
-  <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile Details"/>
+  <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" width="668" alt="Profile Details"/>
 </div>
 <br/>
 <div align="center">
